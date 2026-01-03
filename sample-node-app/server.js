@@ -39,7 +39,7 @@ app.get("/health", (req, res) => {
 });
 
 app.get("/", (req, res) => {
-  res.type("text").send(`Hello from Node.js at- ${new Date().toISOString()}\n`);
+  res.type("text").send(`Hello from Node.js at-- ${new Date().toISOString()}\n`);
 });
 
 app.get("/db", async (req, res) => {
